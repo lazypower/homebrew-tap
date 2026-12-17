@@ -1,7 +1,7 @@
 class ContinuityDev < Formula
   desc "Persistent memory for AI coding agents (rolling dev build of main)"
   homepage "https://github.com/lazypower/continuity"
-  version "2026.12.17.033623"
+  version "2026.12.17.113746"
   license "MIT"
 
   # Tracks the tip of main via the rolling "dev" prerelease and installs
@@ -12,7 +12,7 @@ class ContinuityDev < Formula
   on_macos do
     on_arm do
       url "https://github.com/lazypower/continuity/releases/download/dev/continuity-darwin-arm64"
-      sha256 "a9d70dbc9f2fc47881db15761416c13a5ed65396f45f11fafe477cb27acd09b2"
+      sha256 "ef76a6c8723fc4636b207b0f99df48638cc6cd0532776e27581f7d23233cb63c"
 
       def install
         bin.install "continuity-darwin-arm64" => "continuity"
@@ -21,7 +21,7 @@ class ContinuityDev < Formula
 
     on_intel do
       url "https://github.com/lazypower/continuity/releases/download/dev/continuity-darwin-amd64"
-      sha256 "f44e9241e13a740e5f665e9712fbf5f0b4b767193531b899bc8bdeb6daa1d92d"
+      sha256 "78ad6dd9d248ed96d762ebf6b63b90ff68ef5f97e01adcdf41629b0d1ddad9b0"
 
       def install
         bin.install "continuity-darwin-amd64" => "continuity"
@@ -32,7 +32,7 @@ class ContinuityDev < Formula
   on_linux do
     on_arm do
       url "https://github.com/lazypower/continuity/releases/download/dev/continuity-linux-arm64"
-      sha256 "aedd550980bb7e49df76d09588bb99e05d6d569cf49de0f755c8c9d66d5e48d7"
+      sha256 "10f34910f2b248a145bd36f53a6b055b3c7d6629e92f9e45638fe98f2754daad"
 
       def install
         bin.install "continuity-linux-arm64" => "continuity"
@@ -41,7 +41,7 @@ class ContinuityDev < Formula
 
     on_intel do
       url "https://github.com/lazypower/continuity/releases/download/dev/continuity-linux-amd64"
-      sha256 "a5d5c53c7d212298af1ea05af8a10d4700a6a81a930062828b0a5bf0e78010b4"
+      sha256 "aac3535198f856baed3366bb03205b88137745d483b31ff29b42aec099d714ef"
 
       def install
         bin.install "continuity-linux-amd64" => "continuity"
